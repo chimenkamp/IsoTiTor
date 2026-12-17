@@ -1,0 +1,682 @@
+{
+  "placements": [
+    {
+      "asset": "floor-plain",
+      "grid_x": 0,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 0,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 0,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 0,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 0,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 0,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 0,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 1,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 1,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 1,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 1,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 1,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 1,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 1,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 2,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 2,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 2,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 2,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 2,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 2,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 2,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 3,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 3,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 3,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 3,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 3,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 3,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-crossing",
+      "grid_x": 3,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 4,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 4,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 4,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 4,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 4,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 4,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 4,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 5,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 5,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 5,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 5,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 5,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 5,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 5,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-hazard",
+      "grid_x": 6,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 6,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 6,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 6,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 6,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 6,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 6,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 7,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 7,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 7,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 7,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 7,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 7,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 7,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 8,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 8,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 8,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 8,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 8,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-plain",
+      "grid_x": 8,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "floor-lane",
+      "grid_x": 8,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "corner-wall",
+      "grid_x": 0,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "window-wall",
+      "grid_x": 1,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "solid-wall",
+      "grid_x": 2,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "window-wall",
+      "grid_x": 3,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "solid-wall",
+      "grid_x": 4,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "window-wall",
+      "grid_x": 5,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "solid-wall",
+      "grid_x": 6,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "window-wall",
+      "grid_x": 7,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "solid-wall",
+      "grid_x": 8,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "cnc-mill",
+      "grid_x": 1,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "cnc-lathe",
+      "grid_x": 2,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "hydraulic-press",
+      "grid_x": 3,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "injection-molder",
+      "grid_x": 4,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "laser-cutter",
+      "grid_x": 5,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "3d-printer",
+      "grid_x": 6,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "storage-tank",
+      "grid_x": 8,
+      "grid_y": 0,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "electrical-cabinet",
+      "grid_x": 8,
+      "grid_y": 1,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "extraction-unit",
+      "grid_x": 8,
+      "grid_y": 3,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "air-compressor",
+      "grid_x": 8,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "rack-loaded",
+      "grid_x": 0,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "rack-loaded",
+      "grid_x": 0,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "pallet-crate",
+      "grid_x": 0,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "pallet-cartons",
+      "grid_x": 1,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "forklift",
+      "grid_x": 1,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "pallet-jack",
+      "grid_x": 2,
+      "grid_y": 6,
+      "orientation_degrees": 90
+    },
+    {
+      "asset": "robot-cell",
+      "grid_x": 2,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "safety-fence",
+      "grid_x": 3,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "safety-gate",
+      "grid_x": 4,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "assembly-workbench",
+      "grid_x": 5,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "control-console",
+      "grid_x": 6,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "agv-cart",
+      "grid_x": 4,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "material-cart",
+      "grid_x": 7,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "shipping-container",
+      "grid_x": 8,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "barrel-pallet",
+      "grid_x": 8,
+      "grid_y": 5,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "parts-bin",
+      "grid_x": 6,
+      "grid_y": 6,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "conveyor-stop-gate",
+      "grid_x": 0,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "washing-tunnel",
+      "grid_x": 1,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "inspection-station",
+      "grid_x": 2,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "belt-straight-x",
+      "grid_x": 3,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "industrial-oven",
+      "grid_x": 4,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "weighing-station",
+      "grid_x": 5,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "labeling-machine",
+      "grid_x": 6,
+      "grid_y": 2,
+      "orientation_degrees": 0
+    },
+    {
+      "asset": "belt-corner",
+      "grid_x": 7,
+      "grid_y": 2,
+      "orientation_degrees": 90
+    },
+    {
+      "asset": "roller-straight-x",
+      "grid_x": 7,
+      "grid_y": 3,
+      "orientation_degrees": 90
+    },
+    {
+      "asset": "belt-corner",
+      "grid_x": 7,
+      "grid_y": 4,
+      "orientation_degrees": 180
+    },
+    {
+      "asset": "packaging-machine",
+      "grid_x": 6,
+      "grid_y": 4,
+      "orientation_degrees": 180
+    },
+    {
+      "asset": "conveyor-loaded-belt",
+      "grid_x": 5,
+      "grid_y": 4,
+      "orientation_degrees": 180
+    },
+    {
+      "asset": "conveyor-photoeye",
+      "grid_x": 4,
+      "grid_y": 4,
+      "orientation_degrees": 180
+    },
+    {
+      "asset": "roller-straight-x",
+      "grid_x": 3,
+      "grid_y": 4,
+      "orientation_degrees": 180
+    },
+    {
+      "asset": "belt-turntable",
+      "grid_x": 2,
+      "grid_y": 4,
+      "orientation_degrees": 0
+    }
+  ]
+}

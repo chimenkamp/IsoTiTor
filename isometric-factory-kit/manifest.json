@@ -1,0 +1,5029 @@
+{
+  "title": "Modular isometric factory kit",
+  "distinct_designs": 64,
+  "orientations_per_design": 4,
+  "canvas_px": [
+    512,
+    512
+  ],
+  "projection": {
+    "type": "orthographic isometric",
+    "ground_axis_degrees": 30,
+    "unit_px": 200.0,
+    "ground_anchor_px": [
+      256.0,
+      352.0
+    ],
+    "x_tile_step_px": [
+      173.20508075688772,
+      100.0
+    ],
+    "y_tile_step_px": [
+      -173.20508075688772,
+      100.0
+    ],
+    "z_unit_step_px": [
+      0,
+      -200.0
+    ]
+  },
+  "connection_standard": {
+    "belt_width_units": 0.36,
+    "belt_top_units": 0.32,
+    "elevated_belt_top_units": 0.64
+  },
+  "assets": [
+    {
+      "id": "belt-straight-x",
+      "title": "Straight belt",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-straight-x--r000.svg",
+          "png": "png/conveyors/belt-straight-x--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-straight-x--r090.svg",
+          "png": "png/conveyors/belt-straight-x--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-straight-x--r180.svg",
+          "png": "png/conveyors/belt-straight-x--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-straight-x--r270.svg",
+          "png": "png/conveyors/belt-straight-x--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roller-straight-x",
+      "title": "Roller conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/roller-straight-x--r000.svg",
+          "png": "png/conveyors/roller-straight-x--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/roller-straight-x--r090.svg",
+          "png": "png/conveyors/roller-straight-x--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/roller-straight-x--r180.svg",
+          "png": "png/conveyors/roller-straight-x--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/roller-straight-x--r270.svg",
+          "png": "png/conveyors/roller-straight-x--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-corner",
+      "title": "Corner conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-corner--r000.svg",
+          "png": "png/conveyors/belt-corner--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-corner--r090.svg",
+          "png": "png/conveyors/belt-corner--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-corner--r180.svg",
+          "png": "png/conveyors/belt-corner--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-corner--r270.svg",
+          "png": "png/conveyors/belt-corner--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-tee",
+      "title": "T transfer junction",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-tee--r000.svg",
+          "png": "png/conveyors/belt-tee--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-tee--r090.svg",
+          "png": "png/conveyors/belt-tee--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-tee--r180.svg",
+          "png": "png/conveyors/belt-tee--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-tee--r270.svg",
+          "png": "png/conveyors/belt-tee--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-cross",
+      "title": "Cross transfer junction",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-cross--r000.svg",
+          "png": "png/conveyors/belt-cross--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-cross--r090.svg",
+          "png": "png/conveyors/belt-cross--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-cross--r180.svg",
+          "png": "png/conveyors/belt-cross--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-cross--r270.svg",
+          "png": "png/conveyors/belt-cross--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-turntable",
+      "title": "Rotary transfer table",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-turntable--r000.svg",
+          "png": "png/conveyors/belt-turntable--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-turntable--r090.svg",
+          "png": "png/conveyors/belt-turntable--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-turntable--r180.svg",
+          "png": "png/conveyors/belt-turntable--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-turntable--r270.svg",
+          "png": "png/conveyors/belt-turntable--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-incline-x",
+      "title": "Inclined conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Connect the low end to 0.32-unit belts and the high end to 0.64-unit belts.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-incline-x--r000.svg",
+          "png": "png/conveyors/belt-incline-x--r000.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                0,
+                0.64
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-incline-x--r090.svg",
+          "png": "png/conveyors/belt-incline-x--r090.png",
+          "ports": [
+            {
+              "position": [
+                0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0,
+                0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-incline-x--r180.svg",
+          "png": "png/conveyors/belt-incline-x--r180.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0,
+                0.64
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-incline-x--r270.svg",
+          "png": "png/conveyors/belt-incline-x--r270.png",
+          "ports": [
+            {
+              "position": [
+                0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0,
+                -0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belt-elevated-x",
+      "title": "Elevated conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/belt-elevated-x--r000.svg",
+          "png": "png/conveyors/belt-elevated-x--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.64
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.64
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/belt-elevated-x--r090.svg",
+          "png": "png/conveyors/belt-elevated-x--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/belt-elevated-x--r180.svg",
+          "png": "png/conveyors/belt-elevated-x--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.64
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.64
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/belt-elevated-x--r270.svg",
+          "png": "png/conveyors/belt-elevated-x--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-ball-corner",
+      "title": "Ball transfer corner",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-ball-corner--r000.svg",
+          "png": "png/conveyors/conveyor-ball-corner--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-ball-corner--r090.svg",
+          "png": "png/conveyors/conveyor-ball-corner--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-ball-corner--r180.svg",
+          "png": "png/conveyors/conveyor-ball-corner--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-ball-corner--r270.svg",
+          "png": "png/conveyors/conveyor-ball-corner--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-stop-gate",
+      "title": "Stop-gate conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-stop-gate--r000.svg",
+          "png": "png/conveyors/conveyor-stop-gate--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-stop-gate--r090.svg",
+          "png": "png/conveyors/conveyor-stop-gate--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-stop-gate--r180.svg",
+          "png": "png/conveyors/conveyor-stop-gate--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-stop-gate--r270.svg",
+          "png": "png/conveyors/conveyor-stop-gate--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-photoeye",
+      "title": "Photoeye conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-photoeye--r000.svg",
+          "png": "png/conveyors/conveyor-photoeye--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-photoeye--r090.svg",
+          "png": "png/conveyors/conveyor-photoeye--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-photoeye--r180.svg",
+          "png": "png/conveyors/conveyor-photoeye--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-photoeye--r270.svg",
+          "png": "png/conveyors/conveyor-photoeye--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-powered-roller",
+      "title": "Powered rollers",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-powered-roller--r000.svg",
+          "png": "png/conveyors/conveyor-powered-roller--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-powered-roller--r090.svg",
+          "png": "png/conveyors/conveyor-powered-roller--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-powered-roller--r180.svg",
+          "png": "png/conveyors/conveyor-powered-roller--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-powered-roller--r270.svg",
+          "png": "png/conveyors/conveyor-powered-roller--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-chain",
+      "title": "Twin-chain conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-chain--r000.svg",
+          "png": "png/conveyors/conveyor-chain--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-chain--r090.svg",
+          "png": "png/conveyors/conveyor-chain--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-chain--r180.svg",
+          "png": "png/conveyors/conveyor-chain--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-chain--r270.svg",
+          "png": "png/conveyors/conveyor-chain--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-diverter",
+      "title": "Conveyor diverter",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-diverter--r000.svg",
+          "png": "png/conveyors/conveyor-diverter--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-diverter--r090.svg",
+          "png": "png/conveyors/conveyor-diverter--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-diverter--r180.svg",
+          "png": "png/conveyors/conveyor-diverter--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-diverter--r270.svg",
+          "png": "png/conveyors/conveyor-diverter--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-scissor-lift",
+      "title": "Scissor transfer lift",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-scissor-lift--r000.svg",
+          "png": "png/conveyors/conveyor-scissor-lift--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.64
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.64
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-scissor-lift--r090.svg",
+          "png": "png/conveyors/conveyor-scissor-lift--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-scissor-lift--r180.svg",
+          "png": "png/conveyors/conveyor-scissor-lift--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.64
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.64
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-scissor-lift--r270.svg",
+          "png": "png/conveyors/conveyor-scissor-lift--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.64
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conveyor-loaded-belt",
+      "title": "Loaded conveyor",
+      "category": "conveyors",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/conveyors/conveyor-loaded-belt--r000.svg",
+          "png": "png/conveyors/conveyor-loaded-belt--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/conveyors/conveyor-loaded-belt--r090.svg",
+          "png": "png/conveyors/conveyor-loaded-belt--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/conveyors/conveyor-loaded-belt--r180.svg",
+          "png": "png/conveyors/conveyor-loaded-belt--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/conveyors/conveyor-loaded-belt--r270.svg",
+          "png": "png/conveyors/conveyor-loaded-belt--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cnc-mill",
+      "title": "CNC milling center",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/cnc-mill--r000.svg",
+          "png": "png/machines/cnc-mill--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/cnc-mill--r090.svg",
+          "png": "png/machines/cnc-mill--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/cnc-mill--r180.svg",
+          "png": "png/machines/cnc-mill--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/cnc-mill--r270.svg",
+          "png": "png/machines/cnc-mill--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "cnc-lathe",
+      "title": "CNC lathe",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/cnc-lathe--r000.svg",
+          "png": "png/machines/cnc-lathe--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/cnc-lathe--r090.svg",
+          "png": "png/machines/cnc-lathe--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/cnc-lathe--r180.svg",
+          "png": "png/machines/cnc-lathe--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/cnc-lathe--r270.svg",
+          "png": "png/machines/cnc-lathe--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "hydraulic-press",
+      "title": "Hydraulic press",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/hydraulic-press--r000.svg",
+          "png": "png/machines/hydraulic-press--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/hydraulic-press--r090.svg",
+          "png": "png/machines/hydraulic-press--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/hydraulic-press--r180.svg",
+          "png": "png/machines/hydraulic-press--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/hydraulic-press--r270.svg",
+          "png": "png/machines/hydraulic-press--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "injection-molder",
+      "title": "Injection molding",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/injection-molder--r000.svg",
+          "png": "png/machines/injection-molder--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/injection-molder--r090.svg",
+          "png": "png/machines/injection-molder--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/injection-molder--r180.svg",
+          "png": "png/machines/injection-molder--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/injection-molder--r270.svg",
+          "png": "png/machines/injection-molder--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "laser-cutter",
+      "title": "Laser cutting table",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/laser-cutter--r000.svg",
+          "png": "png/machines/laser-cutter--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/laser-cutter--r090.svg",
+          "png": "png/machines/laser-cutter--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/laser-cutter--r180.svg",
+          "png": "png/machines/laser-cutter--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/laser-cutter--r270.svg",
+          "png": "png/machines/laser-cutter--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "industrial-oven",
+      "title": "Through-feed oven",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/industrial-oven--r000.svg",
+          "png": "png/machines/industrial-oven--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/industrial-oven--r090.svg",
+          "png": "png/machines/industrial-oven--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/industrial-oven--r180.svg",
+          "png": "png/machines/industrial-oven--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/industrial-oven--r270.svg",
+          "png": "png/machines/industrial-oven--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "washing-tunnel",
+      "title": "Parts washing tunnel",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/washing-tunnel--r000.svg",
+          "png": "png/machines/washing-tunnel--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/washing-tunnel--r090.svg",
+          "png": "png/machines/washing-tunnel--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/washing-tunnel--r180.svg",
+          "png": "png/machines/washing-tunnel--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/washing-tunnel--r270.svg",
+          "png": "png/machines/washing-tunnel--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspection-station",
+      "title": "Vision inspection",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/inspection-station--r000.svg",
+          "png": "png/machines/inspection-station--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/inspection-station--r090.svg",
+          "png": "png/machines/inspection-station--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/inspection-station--r180.svg",
+          "png": "png/machines/inspection-station--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/inspection-station--r270.svg",
+          "png": "png/machines/inspection-station--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weighing-station",
+      "title": "Checkweigher",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/weighing-station--r000.svg",
+          "png": "png/machines/weighing-station--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/weighing-station--r090.svg",
+          "png": "png/machines/weighing-station--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/weighing-station--r180.svg",
+          "png": "png/machines/weighing-station--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/weighing-station--r270.svg",
+          "png": "png/machines/weighing-station--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "packaging-machine",
+      "title": "Packaging machine",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/packaging-machine--r000.svg",
+          "png": "png/machines/packaging-machine--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/packaging-machine--r090.svg",
+          "png": "png/machines/packaging-machine--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/packaging-machine--r180.svg",
+          "png": "png/machines/packaging-machine--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/packaging-machine--r270.svg",
+          "png": "png/machines/packaging-machine--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labeling-machine",
+      "title": "Label applicator",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/labeling-machine--r000.svg",
+          "png": "png/machines/labeling-machine--r000.png",
+          "ports": [
+            {
+              "position": [
+                0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.5,
+                0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/labeling-machine--r090.svg",
+          "png": "png/machines/labeling-machine--r090.png",
+          "ports": [
+            {
+              "position": [
+                -0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                -0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/labeling-machine--r180.svg",
+          "png": "png/machines/labeling-machine--r180.png",
+          "ports": [
+            {
+              "position": [
+                -0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                -1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.5,
+                -0.0,
+                0.32
+              ],
+              "outward_direction": [
+                1,
+                0,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/labeling-machine--r270.svg",
+          "png": "png/machines/labeling-machine--r270.png",
+          "ports": [
+            {
+              "position": [
+                0.0,
+                -0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                -1,
+                0
+              ],
+              "width_units": 0.36
+            },
+            {
+              "position": [
+                0.0,
+                0.5,
+                0.32
+              ],
+              "outward_direction": [
+                0,
+                1,
+                0
+              ],
+              "width_units": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robot-arm",
+      "title": "Industrial robot",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/robot-arm--r000.svg",
+          "png": "png/machines/robot-arm--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/robot-arm--r090.svg",
+          "png": "png/machines/robot-arm--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/robot-arm--r180.svg",
+          "png": "png/machines/robot-arm--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/robot-arm--r270.svg",
+          "png": "png/machines/robot-arm--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "robot-cell",
+      "title": "Robot workcell",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/robot-cell--r000.svg",
+          "png": "png/machines/robot-cell--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/robot-cell--r090.svg",
+          "png": "png/machines/robot-cell--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/robot-cell--r180.svg",
+          "png": "png/machines/robot-cell--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/robot-cell--r270.svg",
+          "png": "png/machines/robot-cell--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "assembly-workbench",
+      "title": "Assembly workbench",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/assembly-workbench--r000.svg",
+          "png": "png/machines/assembly-workbench--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/assembly-workbench--r090.svg",
+          "png": "png/machines/assembly-workbench--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/assembly-workbench--r180.svg",
+          "png": "png/machines/assembly-workbench--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/assembly-workbench--r270.svg",
+          "png": "png/machines/assembly-workbench--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "drill-press",
+      "title": "Drill press",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/drill-press--r000.svg",
+          "png": "png/machines/drill-press--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/drill-press--r090.svg",
+          "png": "png/machines/drill-press--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/drill-press--r180.svg",
+          "png": "png/machines/drill-press--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/drill-press--r270.svg",
+          "png": "png/machines/drill-press--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "3d-printer",
+      "title": "3D printer",
+      "category": "machines",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/machines/3d-printer--r000.svg",
+          "png": "png/machines/3d-printer--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/machines/3d-printer--r090.svg",
+          "png": "png/machines/3d-printer--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/machines/3d-printer--r180.svg",
+          "png": "png/machines/3d-printer--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/machines/3d-printer--r270.svg",
+          "png": "png/machines/3d-printer--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "pallet-empty",
+      "title": "Empty pallet",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/pallet-empty--r000.svg",
+          "png": "png/logistics/pallet-empty--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/pallet-empty--r090.svg",
+          "png": "png/logistics/pallet-empty--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/pallet-empty--r180.svg",
+          "png": "png/logistics/pallet-empty--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/pallet-empty--r270.svg",
+          "png": "png/logistics/pallet-empty--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "pallet-cartons",
+      "title": "Carton pallet",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/pallet-cartons--r000.svg",
+          "png": "png/logistics/pallet-cartons--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/pallet-cartons--r090.svg",
+          "png": "png/logistics/pallet-cartons--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/pallet-cartons--r180.svg",
+          "png": "png/logistics/pallet-cartons--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/pallet-cartons--r270.svg",
+          "png": "png/logistics/pallet-cartons--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "pallet-crate",
+      "title": "Shipping crate",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/pallet-crate--r000.svg",
+          "png": "png/logistics/pallet-crate--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/pallet-crate--r090.svg",
+          "png": "png/logistics/pallet-crate--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/pallet-crate--r180.svg",
+          "png": "png/logistics/pallet-crate--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/pallet-crate--r270.svg",
+          "png": "png/logistics/pallet-crate--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "rack-empty",
+      "title": "Storage rack",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/rack-empty--r000.svg",
+          "png": "png/logistics/rack-empty--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/rack-empty--r090.svg",
+          "png": "png/logistics/rack-empty--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/rack-empty--r180.svg",
+          "png": "png/logistics/rack-empty--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/rack-empty--r270.svg",
+          "png": "png/logistics/rack-empty--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "rack-loaded",
+      "title": "Stocked rack",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/rack-loaded--r000.svg",
+          "png": "png/logistics/rack-loaded--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/rack-loaded--r090.svg",
+          "png": "png/logistics/rack-loaded--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/rack-loaded--r180.svg",
+          "png": "png/logistics/rack-loaded--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/rack-loaded--r270.svg",
+          "png": "png/logistics/rack-loaded--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "parts-shelf",
+      "title": "Picking shelves",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/parts-shelf--r000.svg",
+          "png": "png/logistics/parts-shelf--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/parts-shelf--r090.svg",
+          "png": "png/logistics/parts-shelf--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/parts-shelf--r180.svg",
+          "png": "png/logistics/parts-shelf--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/parts-shelf--r270.svg",
+          "png": "png/logistics/parts-shelf--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "forklift",
+      "title": "Forklift",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/forklift--r000.svg",
+          "png": "png/logistics/forklift--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/forklift--r090.svg",
+          "png": "png/logistics/forklift--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/forklift--r180.svg",
+          "png": "png/logistics/forklift--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/forklift--r270.svg",
+          "png": "png/logistics/forklift--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "pallet-jack",
+      "title": "Pallet jack",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/pallet-jack--r000.svg",
+          "png": "png/logistics/pallet-jack--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/pallet-jack--r090.svg",
+          "png": "png/logistics/pallet-jack--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/pallet-jack--r180.svg",
+          "png": "png/logistics/pallet-jack--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/pallet-jack--r270.svg",
+          "png": "png/logistics/pallet-jack--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "agv-cart",
+      "title": "Autonomous cart",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/agv-cart--r000.svg",
+          "png": "png/logistics/agv-cart--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/agv-cart--r090.svg",
+          "png": "png/logistics/agv-cart--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/agv-cart--r180.svg",
+          "png": "png/logistics/agv-cart--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/agv-cart--r270.svg",
+          "png": "png/logistics/agv-cart--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "workshop-trolley",
+      "title": "Workshop trolley",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/workshop-trolley--r000.svg",
+          "png": "png/logistics/workshop-trolley--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/workshop-trolley--r090.svg",
+          "png": "png/logistics/workshop-trolley--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/workshop-trolley--r180.svg",
+          "png": "png/logistics/workshop-trolley--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/workshop-trolley--r270.svg",
+          "png": "png/logistics/workshop-trolley--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "parts-bin",
+      "title": "Parts bin",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/parts-bin--r000.svg",
+          "png": "png/logistics/parts-bin--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/parts-bin--r090.svg",
+          "png": "png/logistics/parts-bin--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/parts-bin--r180.svg",
+          "png": "png/logistics/parts-bin--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/parts-bin--r270.svg",
+          "png": "png/logistics/parts-bin--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "bulk-hopper",
+      "title": "Bulk hopper",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/bulk-hopper--r000.svg",
+          "png": "png/logistics/bulk-hopper--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/bulk-hopper--r090.svg",
+          "png": "png/logistics/bulk-hopper--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/bulk-hopper--r180.svg",
+          "png": "png/logistics/bulk-hopper--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/bulk-hopper--r270.svg",
+          "png": "png/logistics/bulk-hopper--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "steel-coil",
+      "title": "Steel coil",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/steel-coil--r000.svg",
+          "png": "png/logistics/steel-coil--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/steel-coil--r090.svg",
+          "png": "png/logistics/steel-coil--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/steel-coil--r180.svg",
+          "png": "png/logistics/steel-coil--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/steel-coil--r270.svg",
+          "png": "png/logistics/steel-coil--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "material-cart",
+      "title": "Bar-stock cart",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/material-cart--r000.svg",
+          "png": "png/logistics/material-cart--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/material-cart--r090.svg",
+          "png": "png/logistics/material-cart--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/material-cart--r180.svg",
+          "png": "png/logistics/material-cart--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/material-cart--r270.svg",
+          "png": "png/logistics/material-cart--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "barrel-pallet",
+      "title": "Industrial drums",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/barrel-pallet--r000.svg",
+          "png": "png/logistics/barrel-pallet--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/barrel-pallet--r090.svg",
+          "png": "png/logistics/barrel-pallet--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/barrel-pallet--r180.svg",
+          "png": "png/logistics/barrel-pallet--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/barrel-pallet--r270.svg",
+          "png": "png/logistics/barrel-pallet--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "shipping-container",
+      "title": "Storage container",
+      "category": "logistics",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/logistics/shipping-container--r000.svg",
+          "png": "png/logistics/shipping-container--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/logistics/shipping-container--r090.svg",
+          "png": "png/logistics/shipping-container--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/logistics/shipping-container--r180.svg",
+          "png": "png/logistics/shipping-container--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/logistics/shipping-container--r270.svg",
+          "png": "png/logistics/shipping-container--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "floor-plain",
+      "title": "Concrete floor",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/floor-plain--r000.svg",
+          "png": "png/infrastructure/floor-plain--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/floor-plain--r090.svg",
+          "png": "png/infrastructure/floor-plain--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/floor-plain--r180.svg",
+          "png": "png/infrastructure/floor-plain--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/floor-plain--r270.svg",
+          "png": "png/infrastructure/floor-plain--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "floor-lane",
+      "title": "Marked aisle",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/floor-lane--r000.svg",
+          "png": "png/infrastructure/floor-lane--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/floor-lane--r090.svg",
+          "png": "png/infrastructure/floor-lane--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/floor-lane--r180.svg",
+          "png": "png/infrastructure/floor-lane--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/floor-lane--r270.svg",
+          "png": "png/infrastructure/floor-lane--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "floor-crossing",
+      "title": "Pedestrian crossing",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/floor-crossing--r000.svg",
+          "png": "png/infrastructure/floor-crossing--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/floor-crossing--r090.svg",
+          "png": "png/infrastructure/floor-crossing--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/floor-crossing--r180.svg",
+          "png": "png/infrastructure/floor-crossing--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/floor-crossing--r270.svg",
+          "png": "png/infrastructure/floor-crossing--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "floor-hazard",
+      "title": "Equipment bay",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/floor-hazard--r000.svg",
+          "png": "png/infrastructure/floor-hazard--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/floor-hazard--r090.svg",
+          "png": "png/infrastructure/floor-hazard--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/floor-hazard--r180.svg",
+          "png": "png/infrastructure/floor-hazard--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/floor-hazard--r270.svg",
+          "png": "png/infrastructure/floor-hazard--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "safety-fence",
+      "title": "Safety fence",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/safety-fence--r000.svg",
+          "png": "png/infrastructure/safety-fence--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/safety-fence--r090.svg",
+          "png": "png/infrastructure/safety-fence--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/safety-fence--r180.svg",
+          "png": "png/infrastructure/safety-fence--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/safety-fence--r270.svg",
+          "png": "png/infrastructure/safety-fence--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "safety-gate",
+      "title": "Open safety gate",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/safety-gate--r000.svg",
+          "png": "png/infrastructure/safety-gate--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/safety-gate--r090.svg",
+          "png": "png/infrastructure/safety-gate--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/safety-gate--r180.svg",
+          "png": "png/infrastructure/safety-gate--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/safety-gate--r270.svg",
+          "png": "png/infrastructure/safety-gate--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "solid-wall",
+      "title": "Wall panel",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/solid-wall--r000.svg",
+          "png": "png/infrastructure/solid-wall--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/solid-wall--r090.svg",
+          "png": "png/infrastructure/solid-wall--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/solid-wall--r180.svg",
+          "png": "png/infrastructure/solid-wall--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/solid-wall--r270.svg",
+          "png": "png/infrastructure/solid-wall--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "window-wall",
+      "title": "Observation window",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/window-wall--r000.svg",
+          "png": "png/infrastructure/window-wall--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/window-wall--r090.svg",
+          "png": "png/infrastructure/window-wall--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/window-wall--r180.svg",
+          "png": "png/infrastructure/window-wall--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/window-wall--r270.svg",
+          "png": "png/infrastructure/window-wall--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "corner-wall",
+      "title": "Wall corner",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/corner-wall--r000.svg",
+          "png": "png/infrastructure/corner-wall--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/corner-wall--r090.svg",
+          "png": "png/infrastructure/corner-wall--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/corner-wall--r180.svg",
+          "png": "png/infrastructure/corner-wall--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/corner-wall--r270.svg",
+          "png": "png/infrastructure/corner-wall--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "electrical-cabinet",
+      "title": "Electrical cabinet",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/electrical-cabinet--r000.svg",
+          "png": "png/infrastructure/electrical-cabinet--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/electrical-cabinet--r090.svg",
+          "png": "png/infrastructure/electrical-cabinet--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/electrical-cabinet--r180.svg",
+          "png": "png/infrastructure/electrical-cabinet--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/electrical-cabinet--r270.svg",
+          "png": "png/infrastructure/electrical-cabinet--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "control-console",
+      "title": "Operator console",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/control-console--r000.svg",
+          "png": "png/infrastructure/control-console--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/control-console--r090.svg",
+          "png": "png/infrastructure/control-console--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/control-console--r180.svg",
+          "png": "png/infrastructure/control-console--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/control-console--r270.svg",
+          "png": "png/infrastructure/control-console--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "air-compressor",
+      "title": "Air compressor",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/air-compressor--r000.svg",
+          "png": "png/infrastructure/air-compressor--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/air-compressor--r090.svg",
+          "png": "png/infrastructure/air-compressor--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/air-compressor--r180.svg",
+          "png": "png/infrastructure/air-compressor--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/air-compressor--r270.svg",
+          "png": "png/infrastructure/air-compressor--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "storage-tank",
+      "title": "Storage tank",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/storage-tank--r000.svg",
+          "png": "png/infrastructure/storage-tank--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/storage-tank--r090.svg",
+          "png": "png/infrastructure/storage-tank--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/storage-tank--r180.svg",
+          "png": "png/infrastructure/storage-tank--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/storage-tank--r270.svg",
+          "png": "png/infrastructure/storage-tank--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "extraction-unit",
+      "title": "Dust extraction",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/extraction-unit--r000.svg",
+          "png": "png/infrastructure/extraction-unit--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/extraction-unit--r090.svg",
+          "png": "png/infrastructure/extraction-unit--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/extraction-unit--r180.svg",
+          "png": "png/infrastructure/extraction-unit--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/extraction-unit--r270.svg",
+          "png": "png/infrastructure/extraction-unit--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "tower-light",
+      "title": "Status light",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/tower-light--r000.svg",
+          "png": "png/infrastructure/tower-light--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/tower-light--r090.svg",
+          "png": "png/infrastructure/tower-light--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/tower-light--r180.svg",
+          "png": "png/infrastructure/tower-light--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/tower-light--r270.svg",
+          "png": "png/infrastructure/tower-light--r270.png",
+          "ports": []
+        }
+      ]
+    },
+    {
+      "id": "safety-bollards",
+      "title": "Safety bollards",
+      "category": "infrastructure",
+      "footprint_units": [
+        1,
+        1
+      ],
+      "notes": "Place on the shared one-unit floor grid.",
+      "orientations": [
+        {
+          "degrees": 0,
+          "svg": "svg/infrastructure/safety-bollards--r000.svg",
+          "png": "png/infrastructure/safety-bollards--r000.png",
+          "ports": []
+        },
+        {
+          "degrees": 90,
+          "svg": "svg/infrastructure/safety-bollards--r090.svg",
+          "png": "png/infrastructure/safety-bollards--r090.png",
+          "ports": []
+        },
+        {
+          "degrees": 180,
+          "svg": "svg/infrastructure/safety-bollards--r180.svg",
+          "png": "png/infrastructure/safety-bollards--r180.png",
+          "ports": []
+        },
+        {
+          "degrees": 270,
+          "svg": "svg/infrastructure/safety-bollards--r270.svg",
+          "png": "png/infrastructure/safety-bollards--r270.png",
+          "ports": []
+        }
+      ]
+    }
+  ]
+}

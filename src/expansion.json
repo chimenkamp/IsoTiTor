@@ -1,0 +1,592 @@
+[
+  {
+    "id": "loading-shutter",
+    "title": "Loading shutter",
+    "category": "buildings"
+  },
+  {
+    "id": "personnel-door",
+    "title": "Personnel door",
+    "category": "buildings"
+  },
+  {
+    "id": "exhaust-wall",
+    "title": "Exhaust fan",
+    "category": "buildings"
+  },
+  {
+    "id": "steel-stairs",
+    "title": "Steel stairs",
+    "category": "buildings"
+  },
+  {
+    "id": "catwalk",
+    "title": "Catwalk",
+    "category": "buildings"
+  },
+  {
+    "id": "beam-column",
+    "title": "Steel column",
+    "category": "buildings"
+  },
+  {
+    "id": "guard-booth",
+    "title": "Guard booth",
+    "category": "buildings"
+  },
+  {
+    "id": "service-ladder",
+    "title": "Service ladder",
+    "category": "buildings"
+  },
+  {
+    "id": "pipe-straight",
+    "title": "Straight pipe",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-corner",
+    "title": "Pipe elbow",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-tee",
+    "title": "Pipe tee",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-cross",
+    "title": "Pipe cross",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-valve",
+    "title": "Handwheel valve",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-riser",
+    "title": "Vent stack",
+    "category": "utilities"
+  },
+  {
+    "id": "pipe-pump",
+    "title": "Inline pump",
+    "category": "utilities"
+  },
+  {
+    "id": "fan-chiller",
+    "title": "Air chiller",
+    "category": "utilities"
+  },
+  {
+    "id": "ppe-lockers",
+    "title": "PPE lockers",
+    "category": "workshop"
+  },
+  {
+    "id": "computer-desk",
+    "title": "Computer desk",
+    "category": "workshop"
+  },
+  {
+    "id": "vending-machine",
+    "title": "Vending machine",
+    "category": "workshop"
+  },
+  {
+    "id": "first-aid",
+    "title": "First aid station",
+    "category": "workshop"
+  },
+  {
+    "id": "canteen-table",
+    "title": "Canteen table",
+    "category": "workshop"
+  },
+  {
+    "id": "tool-chest",
+    "title": "Tool chest",
+    "category": "workshop"
+  },
+  {
+    "id": "sorting-bins",
+    "title": "Sorting bins",
+    "category": "workshop"
+  },
+  {
+    "id": "water-cooler",
+    "title": "Water cooler",
+    "category": "workshop"
+  },
+  {
+    "id": "delivery-van",
+    "title": "Delivery van",
+    "category": "yard"
+  },
+  {
+    "id": "tanker-truck",
+    "title": "Tanker truck",
+    "category": "yard"
+  },
+  {
+    "id": "mobile-crane",
+    "title": "Mobile crane",
+    "category": "yard"
+  },
+  {
+    "id": "road-barrier",
+    "title": "Road barrier",
+    "category": "yard"
+  },
+  {
+    "id": "traffic-cones",
+    "title": "Traffic cones",
+    "category": "yard"
+  },
+  {
+    "id": "yard-lights",
+    "title": "Yard lights",
+    "category": "yard"
+  },
+  {
+    "id": "waste-skip",
+    "title": "Waste skip",
+    "category": "yard"
+  },
+  {
+    "id": "yard-planter",
+    "title": "Planter",
+    "category": "yard"
+  },
+  {
+    "id": "road-straight",
+    "title": "Straight road",
+    "category": "roads"
+  },
+  {
+    "id": "road-corner",
+    "title": "Road bend",
+    "category": "roads"
+  },
+  {
+    "id": "road-tee",
+    "title": "T-junction",
+    "category": "roads"
+  },
+  {
+    "id": "road-cross",
+    "title": "Crossroads",
+    "category": "roads"
+  },
+  {
+    "id": "road-crossing",
+    "title": "Zebra crossing",
+    "category": "roads"
+  },
+  {
+    "id": "road-parking",
+    "title": "Parking bay",
+    "category": "roads"
+  },
+  {
+    "id": "road-asphalt",
+    "title": "Asphalt",
+    "category": "roads"
+  },
+  {
+    "id": "storm-drain",
+    "title": "Storm drain",
+    "category": "roads"
+  },
+  {
+    "id": "tube-straight",
+    "title": "Straight tube",
+    "category": "tubes"
+  },
+  {
+    "id": "tube-corner",
+    "title": "Tube bend",
+    "category": "tubes"
+  },
+  {
+    "id": "tube-tee",
+    "title": "Tube tee",
+    "category": "tubes"
+  },
+  {
+    "id": "tube-cross",
+    "title": "Tube cross",
+    "category": "tubes"
+  },
+  {
+    "id": "tube-arrow",
+    "title": "Tube arrow",
+    "category": "tubes"
+  },
+  {
+    "id": "tube-end",
+    "title": "Tube end",
+    "category": "tubes"
+  },
+  {
+    "id": "lkw-curtainsider",
+    "title": "Curtainsider",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-reefer",
+    "title": "Reefer truck",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-flatbed",
+    "title": "Flatbed truck",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-container",
+    "title": "Container truck",
+    "category": "freight"
+  },
+  {
+    "id": "dock-open",
+    "title": "Open dock",
+    "category": "freight"
+  },
+  {
+    "id": "dock-closed",
+    "title": "Closed dock",
+    "category": "freight"
+  },
+  {
+    "id": "delivery-bay",
+    "title": "Delivery bay",
+    "category": "freight"
+  },
+  {
+    "id": "drive-in-bay",
+    "title": "Drive-in bay",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-stand",
+    "title": "Truck bay",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-lane",
+    "title": "Bay extension",
+    "category": "freight"
+  },
+  {
+    "id": "lkw-guides",
+    "title": "Wheel guides",
+    "category": "freight"
+  },
+  {
+    "id": "delivery-zone",
+    "title": "Delivery zone",
+    "category": "freight"
+  },
+  {
+    "id": "robot-cobot",
+    "title": "Cobot",
+    "category": "robots"
+  },
+  {
+    "id": "robot-scara",
+    "title": "SCARA robot",
+    "category": "robots"
+  },
+  {
+    "id": "robot-delta",
+    "title": "Delta picker",
+    "category": "robots"
+  },
+  {
+    "id": "robot-palletizer",
+    "title": "Palletizer",
+    "category": "robots"
+  },
+  {
+    "id": "robot-gantry",
+    "title": "Gantry robot",
+    "category": "robots"
+  },
+  {
+    "id": "robot-welder",
+    "title": "Welding robot",
+    "category": "robots"
+  },
+  {
+    "id": "amr-pallet",
+    "title": "Pallet AMR",
+    "category": "mobile"
+  },
+  {
+    "id": "amr-empty",
+    "title": "Empty AMR",
+    "category": "mobile"
+  },
+  {
+    "id": "amr-shelf",
+    "title": "Shelf AMR",
+    "category": "mobile"
+  },
+  {
+    "id": "amr-roller",
+    "title": "Roller AMR",
+    "category": "mobile"
+  },
+  {
+    "id": "agv-forklift",
+    "title": "AGV forklift",
+    "category": "mobile"
+  },
+  {
+    "id": "agv-tug",
+    "title": "Tow AGV",
+    "category": "mobile"
+  },
+  {
+    "id": "amr-picker",
+    "title": "Picking AMR",
+    "category": "mobile"
+  },
+  {
+    "id": "iot-gateway",
+    "title": "Edge gateway",
+    "category": "iot"
+  },
+  {
+    "id": "iot-dashboard",
+    "title": "IoT dashboard",
+    "category": "iot"
+  },
+  {
+    "id": "server-rack",
+    "title": "Server rack",
+    "category": "iot"
+  },
+  {
+    "id": "pc-workstation",
+    "title": "PC workstation",
+    "category": "iot"
+  },
+  {
+    "id": "cartons-loose",
+    "title": "Loose boxes",
+    "category": "cartons"
+  },
+  {
+    "id": "cartons-stack",
+    "title": "Stacked boxes",
+    "category": "cartons"
+  },
+  {
+    "id": "cartons-tall",
+    "title": "Tall stack of boxes",
+    "category": "cartons"
+  },
+  {
+    "id": "terrain-grass",
+    "title": "Grass",
+    "category": "terrain"
+  },
+  {
+    "id": "terrain-meadow",
+    "title": "Wildflower meadow",
+    "category": "terrain"
+  },
+  {
+    "id": "terrain-earth",
+    "title": "Bare earth",
+    "category": "terrain"
+  },
+  {
+    "id": "terrain-gravel",
+    "title": "Gravel",
+    "category": "terrain"
+  },
+  {
+    "id": "terrain-sand",
+    "title": "Sand",
+    "category": "terrain"
+  },
+  {
+    "id": "terrain-water",
+    "title": "Pond water",
+    "category": "terrain"
+  },
+  {
+    "id": "tree-oak",
+    "title": "Oak tree",
+    "category": "trees"
+  },
+  {
+    "id": "tree-pine",
+    "title": "Pine tree",
+    "category": "trees"
+  },
+  {
+    "id": "tree-birch",
+    "title": "Silver birch",
+    "category": "trees"
+  },
+  {
+    "id": "tree-cherry",
+    "title": "Cherry blossom",
+    "category": "trees"
+  },
+  {
+    "id": "tree-maple",
+    "title": "Autumn maple",
+    "category": "trees"
+  },
+  {
+    "id": "tree-cypress",
+    "title": "Cypress pair",
+    "category": "trees"
+  },
+  {
+    "id": "garden-shrubs",
+    "title": "Shrubs",
+    "category": "garden"
+  },
+  {
+    "id": "garden-hedge",
+    "title": "Hedge",
+    "category": "garden"
+  },
+  {
+    "id": "garden-flowers",
+    "title": "Flower bed",
+    "category": "garden"
+  },
+  {
+    "id": "garden-rocks",
+    "title": "Boulders",
+    "category": "garden"
+  },
+  {
+    "id": "garden-reeds",
+    "title": "Cattails",
+    "category": "garden"
+  },
+  {
+    "id": "garden-lilies",
+    "title": "Water lilies",
+    "category": "garden"
+  },
+  {
+    "id": "path-straight",
+    "title": "Straight path",
+    "category": "paths"
+  },
+  {
+    "id": "path-corner",
+    "title": "Path bend",
+    "category": "paths"
+  },
+  {
+    "id": "path-tee",
+    "title": "Path junction",
+    "category": "paths"
+  },
+  {
+    "id": "path-cross",
+    "title": "Path crossing",
+    "category": "paths"
+  },
+  {
+    "id": "path-stones",
+    "title": "Stepping stones",
+    "category": "paths"
+  },
+  {
+    "id": "path-bridge",
+    "title": "Footbridge",
+    "category": "paths"
+  },
+  {
+    "id": "park-bench",
+    "title": "Park bench",
+    "category": "park"
+  },
+  {
+    "id": "park-picnic",
+    "title": "Picnic table",
+    "category": "park"
+  },
+  {
+    "id": "park-lantern",
+    "title": "Park lantern",
+    "category": "park"
+  },
+  {
+    "id": "park-fence",
+    "title": "Rail fence",
+    "category": "park"
+  },
+  {
+    "id": "park-sign",
+    "title": "Trail sign",
+    "category": "park"
+  },
+  {
+    "id": "park-fountain",
+    "title": "Fountain",
+    "category": "park"
+  },
+  {
+    "id": "overlay-wifi",
+    "title": "Wi-Fi signal",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-send",
+    "title": "Send data",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-receive",
+    "title": "Receive data",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-radio",
+    "title": "Radio beacon",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-temperature",
+    "title": "Temperature sensor",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-proximity",
+    "title": "Proximity sensor",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-cloud",
+    "title": "Cloud sync",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-network",
+    "title": "IoT network",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-pulse",
+    "title": "Live telemetry",
+    "category": "overlays"
+  },
+  {
+    "id": "overlay-alert",
+    "title": "Sensor alert",
+    "category": "overlays"
+  }
+]

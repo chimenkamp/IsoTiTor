@@ -1,0 +1,159 @@
+{
+  "description": "Actual ports from the exported models in the example factory",
+  "joins": [
+    {
+      "from": "conveyor-stop-gate",
+      "to": "washing-tunnel",
+      "position": [
+        0.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "washing-tunnel",
+      "to": "inspection-station",
+      "position": [
+        1.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "inspection-station",
+      "to": "belt-straight-x",
+      "position": [
+        2.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "belt-straight-x",
+      "to": "industrial-oven",
+      "position": [
+        3.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "industrial-oven",
+      "to": "weighing-station",
+      "position": [
+        4.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "weighing-station",
+      "to": "labeling-machine",
+      "position": [
+        5.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "labeling-machine",
+      "to": "belt-corner",
+      "position": [
+        6.5,
+        2.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "belt-corner",
+      "to": "roller-straight-x",
+      "position": [
+        7.0,
+        2.5,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "roller-straight-x",
+      "to": "belt-corner",
+      "position": [
+        7.0,
+        3.5,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "belt-corner",
+      "to": "packaging-machine",
+      "position": [
+        6.5,
+        4.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "packaging-machine",
+      "to": "conveyor-loaded-belt",
+      "position": [
+        5.5,
+        4.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "conveyor-loaded-belt",
+      "to": "conveyor-photoeye",
+      "position": [
+        4.5,
+        4.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "conveyor-photoeye",
+      "to": "roller-straight-x",
+      "position": [
+        3.5,
+        4.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    },
+    {
+      "from": "roller-straight-x",
+      "to": "belt-turntable",
+      "position": [
+        2.5,
+        4.0,
+        0.32
+      ],
+      "position_error_units": 0.0,
+      "opposing_directions": true
+    }
+  ]
+}

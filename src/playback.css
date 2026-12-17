@@ -1,0 +1,15 @@
+.transport { left: 50%; transform: translateX(-50%); bottom: 20px; padding: 4px; border-radius: 10px; }
+.transport .primary { width: 122px; height: 30px; padding: 0; font-size: 12px; border-radius: 6px; }
+.transport .primary svg { fill: currentColor; width: 14px; }
+.transport .icon { height: 30px; min-width: 30px; }
+.transport .icon svg { width: 16px; }
+.monitor .heading svg { color: var(--accent); }
+.trip { margin: 18px 0; font-size: 12px; font-weight: 530; }
+.trip > div:first-child { display: flex; align-items: center; gap: 8px; }
+.trip i { width: 8px; height: 8px; border-radius: 50%; }
+.trip span { margin-left: auto; font-weight: 420; color: var(--soft); }
+.trip > div:last-child { height: 4px; background: var(--line-bright); margin-top: 8px; border-radius: 4px; overflow: hidden; }
+.trip > div:last-child div { height: 100%; }
+@media (max-width: 1120px) and (min-width: 981px), (max-width: 610px) {
+  .transport { bottom: 72px; }
+}

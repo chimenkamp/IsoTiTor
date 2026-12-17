@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Marked aisle — orientation 180">
+<title>Marked aisle — orientation 180</title>
+<desc>Low-poly factory module; true 30-degree isometric projection; shared scale and ground anchor. Place on the shared one-unit floor grid.</desc>
+<g>
+<polygon points="256.000,452.000 82.795,352.000 256.000,252.000 429.205,352.000" fill="#e5ede9" stroke="#e5ede9" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="256.000,457.000 82.795,357.000 82.795,352.000 256.000,452.000" fill="#c6d5d2" stroke="#c6d5d2" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="256.000,457.000 256.000,452.000 429.205,352.000 429.205,357.000" fill="#a8bebe" stroke="#a8bebe" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="401.492,367.800 228.287,267.800 228.287,267.600 401.492,367.600" fill="#e8aa4a" stroke="#e8aa4a" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="278.517,438.800 278.517,438.600 283.713,435.600 283.713,435.800" fill="#c48636" stroke="#c48636" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="401.492,367.800 401.492,367.600 406.688,364.600 406.688,364.800" fill="#c48636" stroke="#c48636" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="278.517,438.800 105.312,338.800 105.312,338.600 278.517,438.600" fill="#e8aa4a" stroke="#e8aa4a" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="278.517,438.600 105.312,338.600 110.508,335.600 283.713,435.600" fill="#ffd074" stroke="#ffd074" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="401.492,367.600 228.287,267.600 233.483,264.600 406.688,364.600" fill="#ffd074" stroke="#ffd074" stroke-width="0.35" stroke-linejoin="round"/>
+</g>
+</svg>

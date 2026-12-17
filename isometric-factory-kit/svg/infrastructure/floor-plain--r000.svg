@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Concrete floor — orientation 000">
+<title>Concrete floor — orientation 000</title>
+<desc>Low-poly factory module; true 30-degree isometric projection; shared scale and ground anchor. Place on the shared one-unit floor grid.</desc>
+<g>
+<polygon points="256.000,252.000 429.205,352.000 256.000,452.000 82.795,352.000" fill="#e5ede9" stroke="#e5ede9" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="429.205,357.000 256.000,457.000 256.000,452.000 429.205,352.000" fill="#a8bebe" stroke="#a8bebe" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="82.795,357.000 256.000,457.000 256.000,452.000 82.795,352.000" fill="#c6d5d2" stroke="#c6d5d2" stroke-width="0.35" stroke-linejoin="round"/>
+</g>
+</svg>

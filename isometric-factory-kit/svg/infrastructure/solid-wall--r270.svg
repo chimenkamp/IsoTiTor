@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Wall panel — orientation 270">
+<title>Wall panel — orientation 270</title>
+<desc>Low-poly factory module; true 30-degree isometric projection; shared scale and ground anchor. Place on the shared one-unit floor grid.</desc>
+<g>
+<polygon points="82.795,352.000 82.795,164.000 94.919,171.000 94.919,359.000" fill="#afc5c9" stroke="#afc5c9" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="94.919,359.000 268.124,259.000 268.124,71.000 94.919,171.000" fill="#7895a2" stroke="#7895a2" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="96.651,360.000 269.856,260.000 269.856,222.000 96.651,322.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="95.092,359.100 95.092,321.100 96.651,322.000 96.651,360.000" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="95.092,321.100 268.298,221.100 269.856,222.000 96.651,322.000" fill="#56b8ab" stroke="#56b8ab" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="82.795,164.000 256.000,64.000 268.124,71.000 94.919,171.000" fill="#e5efed" stroke="#e5efed" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="81.063,158.000 254.268,58.000 269.856,67.000 96.651,167.000" fill="#fafcf4" stroke="#fafcf4" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="81.063,163.000 81.063,158.000 96.651,167.000 96.651,172.000" fill="#dce7dd" stroke="#dce7dd" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="96.651,172.000 269.856,72.000 269.856,67.000 96.651,167.000" fill="#beccc8" stroke="#beccc8" stroke-width="0.35" stroke-linejoin="round"/>
+</g>
+</svg>

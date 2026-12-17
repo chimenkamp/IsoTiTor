@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Parts bin — orientation 000">
+<title>Parts bin — orientation 000</title>
+<desc>Low-poly factory module; true 30-degree isometric projection; shared scale and ground anchor. Place on the shared one-unit floor grid.</desc>
+<g>
+<polygon points="251.670,293.500 247.340,296.000 247.340,291.000 251.670,288.500" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="243.010,293.500 357.325,359.500 357.325,354.500 243.010,288.500" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="247.340,296.000 154.675,349.500 154.675,344.500 247.340,291.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="247.340,286.000 361.655,352.000 264.660,408.000 150.345,342.000" fill="#47596a" stroke="#47596a" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="247.340,232.000 251.670,229.500 251.670,288.500 247.340,291.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="357.325,354.500 357.325,295.500 243.010,229.500 243.010,288.500" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="154.675,344.500 154.675,303.420 247.340,249.920 247.340,291.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="154.675,298.420 268.990,364.420 264.660,366.920 150.345,300.920" fill="#56b8ab" stroke="#56b8ab" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="154.675,303.420 154.675,285.500 247.340,232.000 247.340,249.920" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="247.340,227.000 361.655,293.000 357.325,295.500 243.010,229.500" fill="#56b8ab" stroke="#56b8ab" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="247.340,227.000 251.670,229.500 154.675,285.500 150.345,283.000" fill="#56b8ab" stroke="#56b8ab" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="357.325,290.500 361.655,293.000 264.660,349.000 260.330,346.500" fill="#56b8ab" stroke="#56b8ab" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="361.655,357.000 264.660,413.000 264.660,408.000 361.655,352.000" fill="#233142" stroke="#233142" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="361.655,357.000 357.325,359.500 357.325,295.500 361.655,293.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="268.990,410.500 264.660,413.000 264.660,366.920 268.990,364.420" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="361.655,357.000 264.660,413.000 264.660,349.000 361.655,293.000" fill="#1b626f" stroke="#1b626f" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="150.345,347.000 264.660,413.000 264.660,408.000 150.345,342.000" fill="#2f4052" stroke="#2f4052" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="150.345,347.000 264.660,413.000 264.660,366.920 150.345,300.920" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="150.345,347.000 154.675,349.500 154.675,285.500 150.345,283.000" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="260.330,410.500 264.660,413.000 264.660,349.000 260.330,346.500" fill="#2e8a89" stroke="#2e8a89" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="188.519,353.840 225.100,374.960 225.100,358.960 188.519,337.840" fill="#dce7dd" stroke="#dce7dd" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="225.620,374.660 225.100,374.960 225.100,358.960 225.620,358.660" fill="#beccc8" stroke="#beccc8" stroke-width="0.35" stroke-linejoin="round"/>
+<polygon points="189.039,337.540 225.620,358.660 225.100,358.960 188.519,337.840" fill="#fafcf4" stroke="#fafcf4" stroke-width="0.35" stroke-linejoin="round"/>
+</g>
+</svg>

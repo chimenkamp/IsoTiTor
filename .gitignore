@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-pages/
+.env
+.env.*
+!.env.example
+__pycache__/
+.DS_Store
+
+.ruff_cache/
+.mypy_cache/
