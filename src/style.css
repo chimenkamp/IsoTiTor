@@ -34,6 +34,9 @@ body { overflow: hidden; }
 #root { height: 100vh; height: 100dvh; display: grid; grid-template: 64px minmax(0,1fr) 36px / minmax(0,1fr); }
 .loading { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; }
 .loading img { width: 48px; }
+.loading h1 { margin: 0; font-size: 22px; }
+.loading p { max-width: min(390px, 90vw); color: var(--soft); text-align: center; }
+@media (scripting: none) { .loading span { display: none; } }
 button, input, select {
   font: inherit; letter-spacing: inherit; border: 0; background: none;
   color: inherit; padding: 0; margin: 0; min-width: 0;

@@ -1,10 +1,11 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react"
-import { APP_NAME } from "./deployment"
+import { APP_NAME, IS_PAGES } from "./deployment"
 import type { Media } from "./media"
 import { downloadProject, persist, SaveConflict, type ProjectEntry } from "./storage"
 import type { Project } from "./types"
 
 const PARAMETER: string = "project"
+const SITE_TITLE: string = IS_PAGES ? document.title : APP_NAME
 export type SaveStatus = "Saved" | "Saving" | "Autosave off" | "Save failed" | "Save conflict"
 
 export interface Workspace {
@@ -81,7 +82,7 @@ export function useProjectSave(project: Project, workspace: Workspace): SaveCont
   const unsaved: boolean = status === "Autosave off" ? snapshot !== project : status !== "Saved"
   useExitGuard(unsaved)
   useEffect(() => {
-    document.title = project.name + " · " + APP_NAME
+    document.title = IS_PAGES ? SITE_TITLE + " · " + project.name : project.name + " · " + APP_NAME
   }, [project.name])
 
   /** Leave local save conflicts intact when exporting a backup. */

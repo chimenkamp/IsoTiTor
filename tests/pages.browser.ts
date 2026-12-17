@@ -16,6 +16,8 @@ import { catalog, readProject } from "../src/project"
 import type { Project } from "../src/types"
 
 const BASE: string = "/IsoTiTor/"
+const PUBLIC_URL: string = "https://chimenkamp.github.io/IsoTiTor/"
+const TITLE: string = "Free Isometric Tile Editor · Isometric Tiles"
 const HOST: string = "127.0.0.1"
 const PORT: number = 5197
 const ADDRESS: string = `http://${HOST}:${PORT}${BASE}`
@@ -79,7 +81,7 @@ async function closePages(): Promise<void> {
 /** Wait for the new workspace to finish loading its artwork. */
 async function ready(name: string): Promise<void> {
   await page.locator(".project-menu .trigger").getByText(name, { exact: true }).waitFor()
-  assert.equal(await page.title(), name + " · Isometric Tiles")
+  assert.equal(await page.title(), TITLE + " · " + name)
   assert.equal(page.url(), ADDRESS)
 }
 
@@ -235,8 +237,34 @@ async function unavailableTile(path: string, failures: number): Promise<void> {
   }
 }
 
+/** Check the published HTML before JavaScript or the artwork loader can run. */
+async function searchPreview(): Promise<void> {
+  const tab: Page = await browser.newPage({ javaScriptEnabled: false })
+  try {
+    await tab.goto(ADDRESS)
+    assert.equal(await tab.title(), TITLE)
+    assert.equal(await tab.locator("h1").innerText(), "Free isometric tile editor")
+    assert.match((await tab.locator('meta[name="description"]').getAttribute("content")) ?? "", /warehouse/i)
+    assert.equal(await tab.locator('link[rel="canonical"]').getAttribute("href"), PUBLIC_URL)
+    assert.equal(await tab.locator('meta[property="og:url"]').getAttribute("content"), PUBLIC_URL)
+    const previewURL: string = PUBLIC_URL + "editor.png"
+    assert.equal(await tab.locator('meta[property="og:image"]').getAttribute("content"), previewURL)
+    const screenshot: Response = await fetch(ADDRESS + "editor.png")
+    assert.deepEqual(Buffer.from(await screenshot.arrayBuffer()), await readFile("docs/editor.png"))
+    const data: { url: string; isAccessibleForFree: boolean; screenshot: string } = JSON.parse(
+      await tab.locator('script[type="application/ld+json"]').innerText(),
+    )
+    assert.equal(data.url, PUBLIC_URL)
+    assert.equal(data.isAccessibleForFree, true)
+    assert.equal(data.screenshot, previewURL)
+  } finally {
+    await tab.close()
+  }
+}
+
 before(openPages)
 after(closePages)
+test("Pages describes the free editor without JavaScript", searchPreview)
 test("Pages limits concurrent artwork requests", boundedRequests)
 test("Pages recovers when a tile returns temporary HTTP 503 errors", () => unavailableTile(PICNIC, RETRY_LIMIT))
 test("Pages stops retrying and names a persistently failing tile", () => unavailableTile(BELT, RETRY_LIMIT + 1))

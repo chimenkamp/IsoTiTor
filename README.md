@@ -1,6 +1,6 @@
 # Isometric Tiles
 
-Isometric Tiles is a browser editor for drawing factories, warehouses and outdoor scenes on a grid. Place tiles on layers, rotate them in quarter turns, and save the layout as editable JSON or export it as a PNG, JPEG or WebP image.
+[Isometric Tiles](https://chimenkamp.github.io/IsoTiTor/) is a free, open-source isometric tile editor for drawing factory layouts, warehouse floor plans and outdoor maps in your browser. Place tiles on layers, rotate them in quarter turns, and save the layout as editable JSON or export it as a PNG, JPEG or WebP image.
 
 ![The editor showing Factory Floor with the tile library and layer controls](docs/editor.png)
 

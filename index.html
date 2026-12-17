@@ -5,11 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#18191d" />
     <link rel="icon" href="/mark.svg" />
-    <title>Isometric Tiles</title>
+    <title>Free Isometric Tile Editor · Isometric Tiles</title>
+    <meta
+      name="description"
+      content="Draw factory layouts, warehouse floor plans and outdoor maps with 182 isometric tiles in your browser. Save editable JSON or export PNG, JPEG or WebP for free."
+    />
+    <link rel="canonical" href="https://chimenkamp.github.io/IsoTiTor/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://chimenkamp.github.io/IsoTiTor/" />
+    <meta property="og:title" content="Free Isometric Tile Editor · Isometric Tiles" />
+    <meta
+      property="og:description"
+      content="Plan a factory, warehouse or outdoor scene in your browser. Edit layers, draw robot routes and export the layout as an image or JSON."
+    />
+    <meta property="og:image" content="https://chimenkamp.github.io/IsoTiTor/editor.png" />
+    <meta property="og:image:alt" content="Factory layout with the isometric tile library and layer controls" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Isometric Tiles",
+        "url": "https://chimenkamp.github.io/IsoTiTor/",
+        "description": "Free isometric tile editor for factory layouts, warehouse floor plans and outdoor maps.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/license/mit",
+        "screenshot": "https://chimenkamp.github.io/IsoTiTor/editor.png"
+      }
+    </script>
   </head>
   <body>
     <div id="root">
-      <div class="loading"><img src="/mark.svg" alt="" />Loading factory kit…</div>
+      <main class="loading">
+        <img src="/mark.svg" alt="" />
+        <h1>Free isometric tile editor</h1>
+        <p>Draw factory layouts, warehouses and outdoor maps with 182 tiles. Save editable JSON or export an image.</p>
+        <span>Loading tiles…</span>
+        <noscript>Enable JavaScript to edit a layout.</noscript>
+      </main>
     </div>
     <script type="module" src="/src/start.tsx"></script>
   </body>
