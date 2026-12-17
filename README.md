@@ -47,21 +47,6 @@ python3 main.py
 
 On Windows, use `py -3 main.py` for the last command if you use the Python launcher. Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) and press Ctrl+C in the terminal to stop the server. Return with the same browser profile and address to see saved projects. Python serves files locally. The browser stores the project library.
 
-## Hosting on GitHub Pages
-
-In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**. Push to the default branch, or run **Build and deploy Isometric Tiles** from the **Actions** tab on that branch. The deployment job shows the site URL.
-
-The [workflow](.github/workflows/pages.yml) tests pushes and pull requests. Only a successful build of the default branch can deploy. The site uses relative paths and includes the factory images, so it works under a repository path without a Python server.
-
-To preview the Pages version locally after installing dependencies, run
-
-```sh
-npm run build:pages
-python3 -m http.server 8080 --bind 127.0.0.1 --directory dist-pages
-```
-
-Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). The static files in `dist-pages/` are separate from the local build in `dist/`.
-
 ## Isometric projection
 
 The two ground axes run at 30° to the horizontal in opposite directions. Vertical edges stay vertical, and parallel lines stay parallel. A tile at the back of the scene has the same scale as one at the front. A square on the ground appears as a diamond with a width-to-height ratio of √3 to 1. This is why a straight row of floor tiles runs diagonally across the screen.
