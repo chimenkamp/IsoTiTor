@@ -1,6 +1,22 @@
 # Verification record
 
-Checked the production editor locally on macOS with Node.js 22.22.2, Chrome through Playwright, Python 3.9.0 and Python 3.12. All test inputs used local files or a fresh browser profile.
+Checked the production editor on macOS with Node.js 22.22.2, Chrome through Playwright, Python 3.9.0 and Python 3.12. Browser tests use fresh profiles.
+
+## GitHub Pages artwork loading
+
+| Command or check | Result |
+| --- | --- |
+| GitHub Actions run for `bdc49a5`, Playwright against the published site | Build and deployment succeeded. The original editor requested all 728 images under `/IsoTiTor/`. Three PNG requests returned HTTP 503 with HTML responses. Individual retries of all three returned HTTP 200 and bytes identical to the local images. The reason for the server errors is unknown. |
+| `node --import tsx --test --test-name-pattern='limits concurrent\|temporary HTTP\|stops retrying' tests/pages.browser.ts` before the fix | All three regressions reproduced. Chrome counted 728 simultaneous requests. The editor stopped after the first failure. |
+| `npm run build:pages`, `npm run test:pages` | All six browser checks passed, including the three regressions. The suite limits concurrent requests to 12, injects temporary and persistent HTTP 503 responses, checks recovery and checks the failed image URL when retries run out. |
+| Local preview under `/sample-repository/` with temporary 503 responses for the same three paths | The editor opened with 728 distinct successful images in 731 requests. Only the three affected images needed a second request. |
+| Playwright with the local JavaScript bundle and live GitHub Pages images | Chrome loaded all 728 distinct PNGs with a peak of 12 outstanding requests. Both examples opened and the warehouse routes played. This check did not publish the updated code. |
+| `npm run typecheck`, `npm test`, `npm run build`, `diff -qr`, `cmp` | Passed 91 unit tests and the local build. The built tiles, notices and Pages license matched the source files. |
+| `npm run test:media`, `npm run test:editor`, `npm run test:projects`, `npm run test:warehouse` | Passed 10 media checks, 9 drawing checks, editor interactions, downloads, project migration, parallel editing, artwork isolation, warehouse installation and playback on desktop and mobile layouts. |
+| `git status --short --branch`, `git diff --stat`, `git diff`, `git diff --check`, `rg` | Reviewed the loader, Pages tests and this record. No whitespace errors, unfinished handlers or suppressed type checks were found in the changes. |
+| `python3 -m unittest discover -s tests -p 'test_*.py'` and the same command with `python3.12` | All 13 tests passed on each interpreter. |
+| `oxlint --deny-warnings src tests tools`, `prettier --check --print-width 120 --no-semi "src/*.{ts,tsx}" "tests/*.ts" "tools/tiles/*.ts" tools/pages.ts index.html tsconfig.json package.json` | Passed. |
+| `sh -n start.sh`, `/bin/dash -n start.sh`, `shellcheck start.sh`, `actionlint .github/workflows/pages.yml`, `ruff check main.py src tests`, `ruff format --check main.py src tests`, `python3.12 -m mypy --strict` with a temporary cache on `main.py src tests`, `python3 -m compileall -q main.py src tests` | Passed. |
 
 ## Isometric Tiles and GitHub Pages
 

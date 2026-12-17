@@ -1,12 +1,21 @@
 import assert from "node:assert/strict"
 import { readFile } from "node:fs/promises"
 import { after, before, test } from "node:test"
-import { chromium, type Browser, type Download, type FileChooser, type Locator, type Page } from "playwright"
+import {
+  chromium,
+  type Browser,
+  type Download,
+  type FileChooser,
+  type Locator,
+  type Page,
+  type Request,
+  type Route,
+} from "playwright"
 import { preview, type PreviewServer } from "vite"
 import { catalog, readProject } from "../src/project"
 import type { Project } from "../src/types"
 
-const BASE: string = "/sample-repository/"
+const BASE: string = "/IsoTiTor/"
 const HOST: string = "127.0.0.1"
 const PORT: number = 5197
 const ADDRESS: string = `http://${HOST}:${PORT}${BASE}`
@@ -16,11 +25,25 @@ const CUSTOM: string = "Packing line"
 const TIMEOUT_MS: number = 20000
 const MOBILE: { width: number; height: number } = { width: 390, height: 844 }
 const COMPACT_WIDTHS: number[] = [320, 390, 781, 981]
+const PARALLEL_LIMIT: number = 12
+const RETRY_LIMIT: number = 2
+const UNAVAILABLE: number = 503
+const PICNIC: string = "tiles/park-picnic--r000.png"
+const BELT: string = "isometric-factory-kit/png/conveyors/belt-straight-x--r000.png"
 let server: PreviewServer
 let browser: Browser
 let page: Page
 const failures: string[] = []
 const images: Set<string> = new Set()
+const pending: Set<Request> = new Set()
+let peak: number = 0
+
+/** Measure the browser's outstanding PNG requests during a cold load. */
+function track(request: Request): void {
+  if (!request.url().endsWith(".png")) return
+  pending.add(request)
+  peak = Math.max(peak, pending.size)
+}
 
 /** Mount only the static build beneath a repository path, without SPA fallbacks. */
 async function openPages(): Promise<void> {
@@ -33,6 +56,9 @@ async function openPages(): Promise<void> {
   browser = await chromium.launch({ channel: "chrome" })
   page = await browser.newPage()
   page.setDefaultTimeout(TIMEOUT_MS)
+  page.on("request", track)
+  page.on("requestfinished", (request: Request) => pending.delete(request))
+  page.on("requestfailed", (request: Request) => pending.delete(request))
   page.on("pageerror", (error: Error) => failures.push(error.message))
   page.on("response", (response) => {
     const url: string = response.url()
@@ -176,8 +202,44 @@ async function compactHeader(): Promise<void> {
   assert.deepEqual(failures, [])
 }
 
+/** Prevent the editor from requesting the entire library at once. */
+function boundedRequests(): void {
+  assert.ok(peak > 0 && peak <= PARALLEL_LIMIT, `Peak simultaneous image requests: ${peak}`)
+}
+
+/** Return the observed Pages error for a single image, then let Chrome fetch the real PNG. */
+async function unavailableTile(path: string, failures: number): Promise<void> {
+  const tab: Page = await browser.newPage()
+  tab.setDefaultTimeout(TIMEOUT_MS)
+  let attempts: number = 0
+  await tab.route(ADDRESS + path, async (route: Route): Promise<void> => {
+    attempts++
+    if (attempts <= failures) {
+      await route.fulfill({ status: UNAVAILABLE, contentType: "text/html", body: "Service Unavailable" })
+    } else await route.continue()
+  })
+  try {
+    await tab.goto(ADDRESS, { waitUntil: "domcontentloaded" })
+    await tab.locator('canvas, [role="alert"]').first().waitFor()
+    assert.equal(attempts, RETRY_LIMIT + 1)
+    if (failures > RETRY_LIMIT) {
+      assert.ok((await tab.getByRole("alert").innerText()).includes(path))
+      assert.equal(await tab.locator("canvas").count(), 0)
+    } else {
+      await tab.getByLabel("Isometric canvas").waitFor()
+      assert.equal(await tab.getByRole("alert").count(), 0)
+      assert.equal(await tab.locator(".asset").count(), catalog([]).length)
+    }
+  } finally {
+    await tab.close()
+  }
+}
+
 before(openPages)
 after(closePages)
+test("Pages limits concurrent artwork requests", boundedRequests)
+test("Pages recovers when a tile returns temporary HTTP 503 errors", () => unavailableTile(PICNIC, RETRY_LIMIT))
+test("Pages stops retrying and names a persistently failing tile", () => unavailableTile(BELT, RETRY_LIMIT + 1))
 test("Pages serves all views under a repository path and opens both examples", examples)
 test("Pages edits and exchanges JSON without storing projects or favorites", files)
 test("Pages file controls fit small screens", compactHeader)

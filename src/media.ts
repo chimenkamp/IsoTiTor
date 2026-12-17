@@ -1,4 +1,5 @@
 import kit from "../isometric-factory-kit/manifest.json" with { type: "json" }
+import { IS_PAGES } from "./deployment"
 import { DIAMOND_ASPECT, projectPoint } from "./grid"
 import { tintedTube } from "./tubes"
 import type { Asset, ImportedAsset, Point, Rect, Tile } from "./types"
@@ -11,12 +12,20 @@ const KIT_TILE_WIDTH: number = kit.projection.x_tile_step_px[0] - kit.projection
 const IMPORT_CATEGORY: string = "imports"
 const IMAGE_TYPES: Set<string> = new Set(["image/png", "image/jpeg", "image/webp", "image/svg+xml"])
 const MAX_IMAGE_SIDE: number = 4096
+const MAX_ACTIVE_VIEWS: number = 12
+const PAGES_RETRY_DELAYS_MS: readonly number[] = [350, 1000]
 const RGBA_CHANNELS: number = 4
 const ALPHA_CHANNEL: number = 3
 
 interface Mask {
   bounds: Rect
   alpha: Uint8Array
+}
+
+interface PendingView {
+  key: string
+  url: string
+  imported: boolean
 }
 
 export interface Sprite extends Mask {
@@ -45,15 +54,29 @@ export function scanPixels({ data, width, height }: Pick<ImageData, "data" | "wi
   return { alpha, bounds: { x: left, y: top, width: right - left + 1, height: bottom - top + 1 } }
 }
 
-/** Decode the image as inert artwork and check dimensions before allocating pixel buffers. */
-async function decode(url: string): Promise<HTMLImageElement> {
-  const image: HTMLImageElement = new Image()
-  image.src = url
-  try {
-    await image.decode()
-  } catch (cause) {
-    throw new Error("Could not decode the tile image.", { cause })
+/** Retry temporary Pages failures with a fresh image, without retrying private file imports. */
+async function loadImage(url: string, retry: boolean): Promise<HTMLImageElement> {
+  for (let attempt: number = 0; ; attempt++) {
+    const image: HTMLImageElement = new Image()
+    image.src = url
+    try {
+      await image.decode()
+      return image
+    } catch (cause) {
+      if (!retry) throw new Error("Could not decode the tile image.", { cause })
+      if (attempt >= PAGES_RETRY_DELAYS_MS.length) {
+        throw new Error(`Could not load ${image.src} after ${attempt + 1} attempts. Reload the page to try again.`, {
+          cause,
+        })
+      }
+      await new Promise<void>((resolve) => window.setTimeout(resolve, PAGES_RETRY_DELAYS_MS[attempt]))
+    }
   }
+}
+
+/** Decode the image as inert artwork and check dimensions before allocating pixel buffers. */
+async function decode(url: string, retry: boolean = false): Promise<HTMLImageElement> {
+  const image: HTMLImageElement = await loadImage(url, retry)
   if (!image.naturalWidth || !image.naturalHeight) {
     throw new Error("Image dimensions must be greater than zero.")
   }
@@ -134,23 +157,35 @@ export class Media {
     return media
   }
 
-  /** Commit each batch only after all new image references have decoded successfully. */
-  async load(assets: Asset[]): Promise<void> {
-    const ctx: CanvasRenderingContext2D = pixelContext()
-    const pending: Promise<[string, Sprite]>[] = []
+  /** Yield only uncached views, rejecting conflicting image identifiers. */
+  private *missingViews(assets: Asset[]): Generator<PendingView> {
     for (const asset of assets) {
       for (const view of asset.orientations) {
         const key: string = `${asset.id}:${view.degrees}`
         const source: string | null | undefined = this.sprites.get(key)?.image.getAttribute("src")
         if (source === view.png) continue
         if (source) throw new Error("Tile ID conflict. A different image already uses this identifier.")
-        const imported: boolean = asset.category === IMPORT_CATEGORY
-        pending.push(
-          decode(view.png).then((image): [string, Sprite] => [key, { image, imported, ...measure(ctx, image) }]),
-        )
+        yield { key, url: view.png, imported: asset.category === IMPORT_CATEGORY }
       }
     }
-    for (const [key, sprite] of await Promise.all(pending)) this.sprites.set(key, sprite)
+  }
+
+  /** Limit simultaneous requests and publish the new sprites only after the whole batch succeeds. */
+  async load(assets: Asset[]): Promise<void> {
+    const pending: Generator<PendingView> = this.missingViews(assets)
+    const loaded: Map<string, Sprite> = new Map()
+    const ctx: CanvasRenderingContext2D = pixelContext()
+
+    /** Take the next view from the shared iterator as soon as the previous one finishes. */
+    async function loadViews(): Promise<void> {
+      for (const { key, url, imported } of pending) {
+        const image: HTMLImageElement = await decode(url, IS_PAGES && !imported)
+        loaded.set(key, { image, imported, ...measure(ctx, image) })
+      }
+    }
+
+    await Promise.all(Array.from({ length: MAX_ACTIVE_VIEWS }, loadViews))
+    for (const [key, sprite] of loaded) this.sprites.set(key, sprite)
   }
 
   /** Resolve the exact rendered view without rotating flat artwork. */
